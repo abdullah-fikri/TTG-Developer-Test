@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Tim Teknologi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <!-- left panel -->
+        <div class="left-panel">
+            <div class="overlay-text">
+                <h1>Create your Account</h1>
+                <p>Share your artwork and get projects</p>
+            </div>
+        </div>
+        <!-- right panel -->
+        <form id="registerForm">
+            <!-- fullName -->
+            <label for="fullName">FullName</label>
+            <input type="text" name="fullName" id="fullName" placeholder="Full Name" required>
+            <!-- email -->
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+            <!-- password -->
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Password" required>
+            <!-- confirm password -->
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" name="ConfirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+            <button type="submit">Submit</button>
+            <div id="container"></div>
+        </form>
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>

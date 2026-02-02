@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f3c4c, #020617);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Card utama */
+  main {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  
+  .left-panel {
+    flex: 1;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 1);
+    background: url("https://images.unsplash.com/photo-1542281286-9e0a16bb7366") center/cover;
+    position: relative;
+  }
+  
+  /* overlay teks */
+  .overlay-text {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+    max-width: 80%;
+  }
+  
+  .overlay-text h1 {
+    font-size: 32px;
+    margin: 0 0 10px;
+  }
+  
+  .overlay-text p {
+    font-size: 16px;
+    opacity: 0.85;
+  }
+  
+  
+  /* Form area */
+  form {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  form h2 {
+    margin-bottom: 30px;
+  }
+  
+  label {
+    font-size: 14px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #444;
+  }
+  
+  input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: #0ea5e9;
+  }
+  
+  /* Button */
+  button {
+    margin-top: 25px;
+    padding: 14px;
+    background: #020617;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+  }
+  
+  button:hover {
+    background: #020617cc;
+  }
+  
+  /* Area alert */
+  #container {
+    pointer-events: none;
+    text-align: center;
+  }
+  
+  
+  /* TABLET */
+@media (max-width: 1024px) {
+    main {
+      width: 95%;
+      max-width: 750px;
+    }
+  
+    form {
+      padding: 40px;
+    }
+  }
+  
+  /* MOBILE */
+  @media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    .left-panel {
+      height: 200px;
+    }
+  
+    .overlay-text {
+      bottom: 20px;
+      left: 20px;
+    }
+  
+    .overlay-text h1 {
+      font-size: 22px;
+    }
+  
+    .overlay-text p {
+      font-size: 14px;
+    }
+  }
+  
